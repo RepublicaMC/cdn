@@ -10,7 +10,7 @@
 
 ## Images
 
-| Path | What it is | Size |
+| Path | What | Size |
 |------|------------|------|
 | `item/<material>.png` | Items | 256×256 |
 | `item/<material>/<0-13>.png` | Damaged Items | 256×256 |
